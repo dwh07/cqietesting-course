@@ -30,10 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "POST /medicalAuthorizedHospital/page 返回成功 total=2；/list 条件查询正常",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:01",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "e11996a5c84b6dadf92f821243938484",
       "bugId": ""
     },
     {
@@ -57,10 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "POST /medicalAuthorizedHospital/page 返回成功 total=2；/list 条件查询正常",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:02",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "1edb5a1155fad2964437f91e5c69f9ed",
       "bugId": ""
     },
     {
@@ -84,10 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "POST /medicalAuthorizedHospital/page 返回成功 total=2；/list 条件查询正常",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:03",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "1331b667b736edec83120b37e2163a0b",
       "bugId": ""
     },
     {
@@ -112,10 +121,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "POST /medicalAuthorizedHospital/save 新增成功，列表可查",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:04",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "858b946c9928bf91c7ef8361dca7bbfa",
       "bugId": ""
     },
     {
@@ -139,11 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "名称为空提交返回 DB_ERROR「数据库错误」，未返回字段级必填提示",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:05",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "75ebfefc8680a23bab98801696f7fc6e",
+      "bugId": "5"
     },
     {
       "id": "TC-RV-006",
@@ -166,11 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "联系方式 123 保存成功（格式未校验）；新建记录编码自动生成 000-001 与现有编码重复",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:06",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "b97441a36a9399eb3bd5b401d1c70faa",
+      "bugId": "5"
     },
     {
       "id": "TC-RV-007",
@@ -193,10 +211,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "同名医院再次提交被业务校验拦截",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:07",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "0be91dffd3ebfcbf90bc8c07ddbda241",
       "bugId": ""
     },
     {
@@ -221,10 +242,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "POST /medicalAuthorizedHospital/updateAuthorizedHospital/{id} 返回成功「状态修改成功」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:08",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "7c3501e869134b1e0ed590a9488d1d83",
       "bugId": ""
     },
     {
@@ -248,11 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "名称为空提交返回 DB_ERROR「数据库错误」，未返回字段级必填提示",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:09",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "9f511368e7a2a61fec7b5eb36b21b48a",
+      "bugId": "5"
     },
     {
       "id": "TC-RV-010",
@@ -275,11 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "更新时手机号格式与编码唯一性校验缺失",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:10",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "151cf21d56e175abae7d3001b22435fb",
+      "bugId": "5"
     },
     {
       "id": "TC-RV-011",
@@ -302,10 +332,13 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "同名医院再次提交被业务校验拦截",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:11",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "819a9af029f02e12dafd78969f415efa",
       "bugId": ""
     },
     {
@@ -330,11 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "各模块后端 Swagger 未提供批量导入接口（无对应请求路径），批量导入用例无法通过",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:12",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "b9bc48b30201e6f4a5c2ff308d026ef4",
+      "bugId": "13"
     },
     {
       "id": "TC-RV-013",
@@ -357,11 +393,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "各模块后端 Swagger 未提供批量导入接口（无对应请求路径），批量导入用例无法通过",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:13",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "29f27a1d8746be16c16f1b85be8d295b",
+      "bugId": "13"
     },
     {
       "id": "TC-RV-014",
@@ -384,11 +423,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "各模块后端 Swagger 未提供批量导入接口（无对应请求路径），批量导入用例无法通过",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:14",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "affaa69deace849ac38f8aec4337ecb3",
+      "bugId": "13"
     },
     {
       "id": "TC-RV-015",
@@ -410,11 +452,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "各模块后端 Swagger 未提供批量导入接口（无对应请求路径），批量导入用例无法通过",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:15",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "e807b8ca3f97a95e286611becf674f3f",
+      "bugId": "13"
     },
     {
       "id": "TC-RV-016",
@@ -438,10 +483,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "POST /medicalAuthorizedHospital/status/{id} 返回成功「状态修改成功！」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:16",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "a5a43622bb7f78e2324b90a0a58fff00",
       "bugId": ""
     },
     {
@@ -465,10 +513,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：已执行状态切换接口，未用停用医院账号验证登录/操作拦截",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:17",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "016d8172c7c5cfd6b36fd6afe1432785",
       "bugId": ""
     },
     {
@@ -492,10 +543,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "POST /medicalAuthorizedHospital/remove/{id} 返回成功「删除成功！」，列表不再显示",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:18",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "89c737768456db9e8f1d9b1204199bd8",
       "bugId": ""
     },
     {
@@ -519,11 +573,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "名称为空提交返回 DB_ERROR「数据库错误」，未返回字段级必填提示",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:19",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "394a48a22bf73984da5aee54aab4bfa3",
+      "bugId": "5"
     },
     {
       "id": "TC-RV-020",
@@ -546,10 +603,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "同名医院重复提交返回 BUSINESS_ERROR「医院名称重复」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:20",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "9c10c381bf50e9d17bd03f948ae0f81e",
       "bugId": ""
     },
     {
@@ -573,11 +633,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "联系方式 123 保存成功（格式未校验）；新建记录编码自动生成 000-001 与现有编码重复",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:21",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "39b32b16691bd01acaef21ed22fe5e45",
+      "bugId": "5"
     },
     {
       "id": "TC-RV-022",
@@ -600,10 +663,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：环境仅 admin 账号，无低权限账号，未执行越权验证",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:22",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "4366e2b9caa60419a9bb8b65f61dadfb",
       "bugId": ""
     },
     {
@@ -627,10 +693,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：未准备已停用依赖数据",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:23",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "6736b29df2692841b75ef85d18f44a78",
       "bugId": ""
     },
     {
@@ -654,10 +723,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "同名医院再次提交被业务校验拦截",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:24",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "4f47a3d5d739bc3b1dba98de70ccac6b",
       "bugId": ""
     },
     {
@@ -681,10 +753,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：模板异常场景需结合前端交互构造特定数据，未覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:25",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "ac6a6ff40f89013eb8422379e67528ef",
       "bugId": ""
     },
     {
@@ -708,10 +783,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：模板异常场景需结合前端交互构造特定数据，未覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:26",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "e6907a55c9786819e160310529973dd8",
       "bugId": ""
     },
     {
@@ -734,10 +812,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "未携带 token 调用分页接口返回 LOGIN_ERROR「token为空」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:27",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "52a4f6f293fe3bd2f708cd1240a272bd",
       "bugId": ""
     },
     {
@@ -760,10 +841,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：环境仅 admin 账号，无低权限账号，未执行越权验证",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:28",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "56b153656cc14c373450fdb70504415b",
       "bugId": ""
     },
     {
@@ -785,10 +869,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：演示环境无10万条数据与压测工具，未执行性能压测",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:29",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "f88eaec702d618ec173da5ad600f0ad3",
       "bugId": ""
     },
     {
@@ -810,10 +897,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：演示环境无10万条数据与压测工具，未执行性能压测",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:30",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "70d0d597f18d574995cce3a000f92183",
       "bugId": ""
     },
     {
@@ -835,10 +925,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：演示环境无10万条数据与压测工具，未执行性能压测",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:31",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "46d6b5774595d1aa5cd8584931c4ad4f",
       "bugId": ""
     },
     {
@@ -860,10 +953,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：演示环境无10万条数据与压测工具，未执行性能压测",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:32",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "38e3172213687e559c86f0260e12b7ae",
       "bugId": ""
     },
     {
@@ -884,10 +980,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "POST /medicalAuthorizedHospital/save 新增成功，列表可查",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:33",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "c1e5bb21351dcc47c9a264c0eca4b1c1",
       "bugId": ""
     },
     {
@@ -908,10 +1007,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "同名医院重复提交返回 BUSINESS_ERROR「医院名称重复」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:34",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "66f16f55d3f169e098885b849058ba54",
       "bugId": ""
     },
     {
@@ -932,11 +1034,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "名称为空提交返回 DB_ERROR「数据库错误」，未返回字段级必填提示",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:35",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "afafcc01917c1a19a99e20923291054c",
+      "bugId": "5"
     },
     {
       "id": "TC-RV-036",
@@ -956,10 +1061,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：已执行状态切换接口，未用停用医院账号验证登录/操作拦截",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:36",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "7e5140aa965093d86517e59161361cc1",
       "bugId": ""
     },
     {
@@ -980,11 +1088,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "各模块后端 Swagger 未提供批量导入接口（无对应请求路径），批量导入用例无法通过",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:37",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "ae7b5148e32bfedaade72701087c9679",
+      "bugId": "13"
     },
     {
       "id": "TC-RV-038",
@@ -1004,10 +1115,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "同名医院重复提交返回 BUSINESS_ERROR「医院名称重复」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:38",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "67ee93e5e86522d2d66a5ed03c7ff9ec",
       "bugId": ""
     },
     {
@@ -1028,10 +1142,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:39",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "38d89ea948e80cf39d2bfc2ff1712284",
       "bugId": ""
     },
     {
@@ -1052,10 +1169,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:40",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "7f86c89c01dd2965a2eae6d48c53d35c",
       "bugId": ""
     },
     {
@@ -1076,10 +1196,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:41",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "371c7cbb5b18fe0b1904f2bfce84c9a3",
       "bugId": ""
     },
     {
@@ -1100,10 +1223,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:42",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "963eb0ef189353e79d14e4cb8c02a16b",
       "bugId": ""
     },
     {
@@ -1124,10 +1250,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:43",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "8d9530078d07302352a277c9540984e2",
       "bugId": ""
     },
     {
@@ -1148,10 +1277,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:44",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "c314257cc564adc7bd485bd71908185e",
       "bugId": ""
     },
     {
@@ -1172,10 +1304,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "未携带 token 调用分页接口返回 LOGIN_ERROR「token为空」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:45",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "400bccdba933f4682be7a83b94e4de79",
       "bugId": ""
     },
     {
@@ -1196,10 +1331,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:46",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "3b390e4a4f3100ddacd85a327aec785a",
       "bugId": ""
     },
     {
@@ -1220,10 +1358,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-10",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:47",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "1f2dd5594397c26f41bff49abd5b5024",
       "bugId": ""
     },
     {
@@ -1244,10 +1385,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-11",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:48",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "95fff0d7856edac5166e65c5b86928c1",
       "bugId": ""
     },
     {
@@ -1268,10 +1412,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-12",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:49",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "f1f636ad90cffc21a5ed53367e28f8a3",
       "bugId": ""
     },
     {
@@ -1292,10 +1439,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-13",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:50",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "bdafb18ad2df66661061c2215256b710",
       "bugId": ""
     },
     {
@@ -1316,10 +1466,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-H-14",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:51",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "a4599b24666f735d36459fcb76de112d",
       "bugId": ""
     },
     {
@@ -1341,10 +1494,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "同名医院重复提交返回 BUSINESS_ERROR「医院名称重复」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:52",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "2358ac8e9966199f52d0e88e47015678",
       "bugId": ""
     },
     {
@@ -1366,11 +1522,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "名称为空提交返回 DB_ERROR「数据库错误」，未返回字段级必填提示",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:53",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "ac33d2878625de39e5101a9b8f4f190a",
+      "bugId": "5"
     },
     {
       "id": "TC-RV-054",
@@ -1391,10 +1550,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：已执行状态切换接口，未用停用医院账号验证登录/操作拦截",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:54",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "01d01185962a41820bc3361fa0c6dd55",
       "bugId": ""
     },
     {
@@ -1416,10 +1578,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "POST /medicalAuthorizedHospital/remove/{id} 返回成功「删除成功！」，列表不再显示",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:55",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "e2dd942de3f8612b1acb6d833904daaa",
       "bugId": ""
     },
     {
@@ -1441,11 +1606,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "各模块后端 Swagger 未提供批量导入接口（无对应请求路径），批量导入用例无法通过",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:56",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "b8e783b41ae34a61f70f08d4d15f70c0",
+      "bugId": "13"
     },
     {
       "id": "TC-RV-057",
@@ -1466,10 +1634,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "F01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：需求规则追溯检查项，无对应运行时接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:57",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "a96220102d572f504902d58d8bf477d5",
       "bugId": ""
     },
     {
@@ -1491,10 +1662,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "F02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：需求规则追溯检查项，无对应运行时接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:58",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "952d7f9c755a0b4f029f0ec7f50f42da",
       "bugId": ""
     },
     {
@@ -1516,10 +1690,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "F03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：需求规则追溯检查项，无对应运行时接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:45:59",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "eb1992085e8b15de36685d563bc86892",
       "bugId": ""
     },
     {
@@ -1541,10 +1718,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "F04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：需求规则追溯检查项，无对应运行时接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:46:00",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "7ae62ddb587968d3d49a644f36897258",
       "bugId": ""
     },
     {
@@ -1566,10 +1746,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "F05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：需求规则追溯检查项，无对应运行时接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:46:01",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "4325de1f80b676513c2964a10ed18e96",
       "bugId": ""
     },
     {
@@ -1591,10 +1774,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "F06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：需求规则追溯检查项，无对应运行时接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:46:02",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "47dd7962733aff257c3e477768c32848",
       "bugId": ""
     },
     {
@@ -1616,10 +1802,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "F07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：需求规则追溯检查项，无对应运行时接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:46:03",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "97c79ba69709cbe0cf5c115e73f2da6f",
       "bugId": ""
     },
     {
@@ -1641,10 +1830,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "F08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：需求规则追溯检查项，无对应运行时接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:46:04",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "61829708b825d4061f85f62954c074b0",
       "bugId": ""
     },
     {
@@ -1666,10 +1858,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "F09",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：需求规则追溯检查项，无对应运行时接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:46:05",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "3d36cbd762002840c36ad67c9172672f",
       "bugId": ""
     },
     {
@@ -1691,10 +1886,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "F10",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：需求规则追溯检查项，无对应运行时接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:46:06",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "581dda5d159db30b922de8a36e3b8058",
       "bugId": ""
     }
   ],

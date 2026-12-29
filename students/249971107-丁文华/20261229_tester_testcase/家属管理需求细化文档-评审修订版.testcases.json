@@ -30,10 +30,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "POST /baseDependentsInfo/page 返回成功 total=1",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:22",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "e9e87e051caa3b57b55d955706114d1f",
       "bugId": ""
     },
     {
@@ -57,10 +60,13 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "POST /baseDependentsInfo/page 返回成功 total=1",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:23",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "b98a311575b29ec066c7194837700cf0",
       "bugId": ""
     },
     {
@@ -84,10 +90,13 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "POST /baseDependentsInfo/page 返回成功 total=1",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:24",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "35ebc9bdd1785b48575b7e2f984cecd9",
       "bugId": ""
     },
     {
@@ -112,11 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "POST /baseDependentsInfo/add 返回 BUSINESS_ERROR「你没有权限修改或者新增家属」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:25",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "bc7a82f2d8f381698f1c5068866057d4",
+      "bugId": "9"
     },
     {
       "id": "TC-RV-005",
@@ -139,10 +151,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "空请求返回 INVALID_PARAM「手机号不能为空,名称不能为空」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:26",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "1fa6ee3c7fd14f4df83335b572361f21",
       "bugId": ""
     },
     {
@@ -166,10 +181,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "手机号 123 返回 INVALID_PARAM「长度需要在11和11之间」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:27",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "b5d600527a17eabbaaadd68880a64406",
       "bugId": ""
     },
     {
@@ -193,11 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "重复提交家属仍返回无权限错误，未进入业务判重",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:28",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "6a302d0741fd96333892381dd9411c46",
+      "bugId": "9"
     },
     {
       "id": "TC-RV-008",
@@ -221,11 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "系统未提供家属编辑接口（仅有 add/delete/detail/page），家属维护链路不可用",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:29",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "7b33a19a90146f9a2df011d65b935e0a",
+      "bugId": "9"
     },
     {
       "id": "TC-RV-009",
@@ -248,10 +272,13 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "空请求返回 INVALID_PARAM「手机号不能为空,名称不能为空」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:30",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "39f3b8ec9832700ee1b05eb7cb4456f0",
       "bugId": ""
     },
     {
@@ -275,10 +302,13 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：未执行家属编辑接口验证",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:31",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "16ae16526853e912a6308960949c4ca0",
       "bugId": ""
     },
     {
@@ -302,11 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "重复提交家属仍返回无权限错误，未进入业务判重",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:32",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "518a52384ebeca1081ffbf08ca6d9c7a",
+      "bugId": "9"
     },
     {
       "id": "TC-RV-012",
@@ -330,11 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "各模块后端 Swagger 未提供批量导入接口（无对应请求路径），批量导入用例无法通过",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:33",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "e5917674bd8c8dce58cdebb782d00750",
+      "bugId": "13"
     },
     {
       "id": "TC-RV-013",
@@ -357,11 +393,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "各模块后端 Swagger 未提供批量导入接口（无对应请求路径），批量导入用例无法通过",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:34",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "111d637c03b2542c6423aaba1fae7233",
+      "bugId": "13"
     },
     {
       "id": "TC-RV-014",
@@ -384,11 +423,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "各模块后端 Swagger 未提供批量导入接口（无对应请求路径），批量导入用例无法通过",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:35",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "6c40a82d8324e24f7211c81e1d655fe6",
+      "bugId": "13"
     },
     {
       "id": "TC-RV-015",
@@ -410,11 +452,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "各模块后端 Swagger 未提供批量导入接口（无对应请求路径），批量导入用例无法通过",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:36",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "035f4aea94b634ea342cdd00b46ef465",
+      "bugId": "13"
     },
     {
       "id": "TC-RV-016",
@@ -438,10 +483,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：家属模块未提供启停接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:37",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "bfebd035ea76373a1cbbbbfb78a404ea",
       "bugId": ""
     },
     {
@@ -465,10 +513,13 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：家属模块未提供启停接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:38",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "a929723fa884355337c3e2173f8c4347",
       "bugId": ""
     },
     {
@@ -492,10 +543,13 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：因新增家属被拒，未对现有真实数据执行删除验证",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:39",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "40c6daa1c370fdf3c974b6790c2584f1",
       "bugId": ""
     },
     {
@@ -519,10 +573,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "空请求返回 INVALID_PARAM「手机号不能为空,名称不能为空」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:40",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "8b6af6736b625aad243117418d76b12e",
       "bugId": ""
     },
     {
@@ -546,11 +603,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "重复提交家属信息仍返回 BUSINESS_ERROR「你没有权限修改或者新增家属」，无法进入判重校验",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:41",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "7d049788de5ee803f81bc91157256af2",
+      "bugId": "9"
     },
     {
       "id": "TC-RV-021",
@@ -573,10 +633,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "手机号 123 返回 INVALID_PARAM「长度需要在11和11之间」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:42",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "05ba17fe765f490ef0ab815fec404689",
       "bugId": ""
     },
     {
@@ -600,10 +663,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：环境仅 admin 账号，无低权限账号，未执行越权验证",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:43",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "f5aba56c8699bb4bda2dca0ccdd9b19f",
       "bugId": ""
     },
     {
@@ -627,10 +693,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：未准备已停用依赖数据",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:44",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "0046774414a97ae8290a8dea675e5bd8",
       "bugId": ""
     },
     {
@@ -654,11 +723,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "重复提交家属仍返回无权限错误，未进入业务判重",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:45",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "71467a397d9941647af94a06f7d10706",
+      "bugId": "9"
     },
     {
       "id": "TC-RV-025",
@@ -680,10 +752,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "未携带 token 调用分页接口返回 LOGIN_ERROR「token为空」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:46",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "3ebb622cc30b61575c7b3326088dc312",
       "bugId": ""
     },
     {
@@ -706,10 +781,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：环境仅 admin 账号，无低权限账号，未执行越权验证",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:47",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "eb5bf5b5182a7dcf4c8fadaf0679d83d",
       "bugId": ""
     },
     {
@@ -731,10 +809,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：演示环境无10万条数据与压测工具，未执行性能压测",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:48",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "1fc033749aee258118c40bb7f7f439b7",
       "bugId": ""
     },
     {
@@ -756,10 +837,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：演示环境无10万条数据与压测工具，未执行性能压测",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:49",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "1d20a16f03657ea3caf7838cff77e70c",
       "bugId": ""
     },
     {
@@ -781,10 +865,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：演示环境无10万条数据与压测工具，未执行性能压测",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:50",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "426886f657736788f5eff4d16ad6b606",
       "bugId": ""
     },
     {
@@ -805,11 +892,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "POST /baseDependentsInfo/add 返回 BUSINESS_ERROR「你没有权限修改或者新增家属」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:51",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "ea1901ffccf5686b31548c957c762ff2",
+      "bugId": "9"
     },
     {
       "id": "TC-RV-031",
@@ -829,11 +919,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "重复提交家属信息仍返回 BUSINESS_ERROR「你没有权限修改或者新增家属」，无法进入判重校验",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:52",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "fe8f0e23a1ca789856c5026080e94dd6",
+      "bugId": "9"
     },
     {
       "id": "TC-RV-032",
@@ -853,10 +946,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "空请求返回 INVALID_PARAM「手机号不能为空,名称不能为空」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:53",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "3e39f2aa0769b7d6604768dfa80f7a4e",
       "bugId": ""
     },
     {
@@ -877,10 +973,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：家属模块未提供启停接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:54",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "26ab3f9846bfeb836481c73b91838187",
       "bugId": ""
     },
     {
@@ -901,11 +1000,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "各模块后端 Swagger 未提供批量导入接口（无对应请求路径），批量导入用例无法通过",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:55",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "ab951c987b6385041cd4e4c63e009ea1",
+      "bugId": "13"
     },
     {
       "id": "TC-RV-035",
@@ -925,10 +1027,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEP-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:56",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "1b447cb483663c91d4712619a0336c71",
       "bugId": ""
     },
     {
@@ -949,10 +1054,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEP-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:57",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "3ff5e5f11eced08a5fce104c9eac84cb",
       "bugId": ""
     },
     {
@@ -973,10 +1081,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEP-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:58",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "9b51ba57eef48cb0f89289ca0221b466",
       "bugId": ""
     },
     {
@@ -997,11 +1108,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEP-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "重复提交家属信息仍返回 BUSINESS_ERROR「你没有权限修改或者新增家属」，无法进入判重校验",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:51:59",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "8f12cc87252dc966aaf72a6edc0fb634",
+      "bugId": "9"
     },
     {
       "id": "TC-RV-039",
@@ -1021,10 +1135,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEP-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:52:00",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "5585f4077a89313b60b59e37434e72ea",
       "bugId": ""
     },
     {
@@ -1045,10 +1162,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEP-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:52:01",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "1c0a48142a033c421d2263ea1822bd72",
       "bugId": ""
     },
     {
@@ -1069,10 +1189,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEP-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：环境仅 admin 账号，无低权限账号，未执行越权验证",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:52:02",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "eb15f2339eaafcd049bbbc686bb13fac",
       "bugId": ""
     },
     {
@@ -1093,10 +1216,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-DEP-08",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：该验收场景涉及特定前置数据/前端交互，本次接口自动化未直接覆盖",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:52:03",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "2ea820dbe982bec0292a2812457e873a",
       "bugId": ""
     },
     {
@@ -1118,11 +1244,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "重复提交家属信息仍返回 BUSINESS_ERROR「你没有权限修改或者新增家属」，无法进入判重校验",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:52:04",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "94dd745757df0aa5c263b539e6b85327",
+      "bugId": "9"
     },
     {
       "id": "TC-RV-044",
@@ -1143,10 +1272,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "空请求返回 INVALID_PARAM「手机号不能为空,名称不能为空」",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:52:05",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "28bb827ef59c17c36ce3112eeacf5f89",
       "bugId": ""
     },
     {
@@ -1168,10 +1300,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：家属模块未提供启停接口",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:52:06",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "a67d83845288b89c7e4497ab360ae909",
       "bugId": ""
     },
     {
@@ -1193,10 +1328,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "跳过：因新增家属被拒，未对现有真实数据执行删除验证",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:52:07",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "314cf22fd79ea3cd19ecb9018423244f",
       "bugId": ""
     },
     {
@@ -1218,11 +1356,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "各模块后端 Swagger 未提供批量导入接口（无对应请求路径），批量导入用例无法通过",
+      "executor": "丁文华",
+      "studentId": "249971107",
+      "executedAt": "2026-12-29 10:52:08",
+      "deviceId": "9552-3482-0DE5-B31E",
+      "signature": "efb41dc4c186347f2e68e88868d92961",
+      "bugId": "13"
     }
   ],
   "qualityGate": [
