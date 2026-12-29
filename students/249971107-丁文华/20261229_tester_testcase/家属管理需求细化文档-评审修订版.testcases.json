@@ -127,8 +127,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:25",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "bc7a82f2d8f381698f1c5068866057d4",
-      "bugId": "9"
+      "signature": "60be8495e01aec5e37d71c5718d4e31b",
+      "bugId": "98"
     },
     {
       "id": "TC-RV-005",
@@ -217,8 +217,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:28",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "6a302d0741fd96333892381dd9411c46",
-      "bugId": "9"
+      "signature": "137ada9a199b3c1edea724d958f45ce6",
+      "bugId": "99"
     },
     {
       "id": "TC-RV-008",
@@ -248,8 +248,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:29",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "7b33a19a90146f9a2df011d65b935e0a",
-      "bugId": "9"
+      "signature": "860a74a9d1cf20894318345bfd5972a6",
+      "bugId": "100"
     },
     {
       "id": "TC-RV-009",
@@ -338,8 +338,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:32",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "518a52384ebeca1081ffbf08ca6d9c7a",
-      "bugId": "9"
+      "signature": "2a8839327c15a7503b6e38778c004f13",
+      "bugId": "101"
     },
     {
       "id": "TC-RV-012",
@@ -369,8 +369,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:33",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "e5917674bd8c8dce58cdebb782d00750",
-      "bugId": "13"
+      "signature": "51f5569cb29e6306e23f72bca8830f90",
+      "bugId": "102"
     },
     {
       "id": "TC-RV-013",
@@ -399,8 +399,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:34",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "111d637c03b2542c6423aaba1fae7233",
-      "bugId": "13"
+      "signature": "4381fc1478f1edc876332952853c5092",
+      "bugId": "103"
     },
     {
       "id": "TC-RV-014",
@@ -429,8 +429,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:35",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "6c40a82d8324e24f7211c81e1d655fe6",
-      "bugId": "13"
+      "signature": "58003dcff788f3778227f96fdf38e1b9",
+      "bugId": "104"
     },
     {
       "id": "TC-RV-015",
@@ -458,8 +458,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:36",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "035f4aea94b634ea342cdd00b46ef465",
-      "bugId": "13"
+      "signature": "620ea0ad4126f42eeb937fc619b1ac34",
+      "bugId": "105"
     },
     {
       "id": "TC-RV-016",
@@ -609,8 +609,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:41",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "7d049788de5ee803f81bc91157256af2",
-      "bugId": "9"
+      "signature": "23c7e2f8b3bd62271111bd28144056a0",
+      "bugId": "106"
     },
     {
       "id": "TC-RV-021",
@@ -729,8 +729,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:45",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "71467a397d9941647af94a06f7d10706",
-      "bugId": "9"
+      "signature": "3e5645992691f40933d10a9362875e0e",
+      "bugId": "107"
     },
     {
       "id": "TC-RV-025",
@@ -898,8 +898,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:51",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "ea1901ffccf5686b31548c957c762ff2",
-      "bugId": "9"
+      "signature": "36423170446e8e233a549a481c26c136",
+      "bugId": "108"
     },
     {
       "id": "TC-RV-031",
@@ -925,8 +925,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:52",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "fe8f0e23a1ca789856c5026080e94dd6",
-      "bugId": "9"
+      "signature": "84f9048e1ad0ca1036b5ee981d53601a",
+      "bugId": "109"
     },
     {
       "id": "TC-RV-032",
@@ -1006,8 +1006,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:55",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "ab951c987b6385041cd4e4c63e009ea1",
-      "bugId": "13"
+      "signature": "0084938b0b6197da977697a64c16dd8f",
+      "bugId": "110"
     },
     {
       "id": "TC-RV-035",
@@ -1114,8 +1114,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:51:59",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "8f12cc87252dc966aaf72a6edc0fb634",
-      "bugId": "9"
+      "signature": "4731b955cb20c106f73dd99648f9ce3c",
+      "bugId": "111"
     },
     {
       "id": "TC-RV-039",
@@ -1250,8 +1250,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:52:04",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "94dd745757df0aa5c263b539e6b85327",
-      "bugId": "9"
+      "signature": "c063d43e5beb7eb589510681ee8700aa",
+      "bugId": "112"
     },
     {
       "id": "TC-RV-044",
@@ -1362,8 +1362,8 @@
       "studentId": "249971107",
       "executedAt": "2026-12-29 10:52:08",
       "deviceId": "9552-3482-0DE5-B31E",
-      "signature": "efb41dc4c186347f2e68e88868d92961",
-      "bugId": "13"
+      "signature": "9053ad7f884d0b529d673f8c5181cd7d",
+      "bugId": "113"
     }
   ],
   "qualityGate": [
